@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "title": "Login Issue",
+    "description": "User cannot log in to the system with valid credentials.",
+    "customer": "John Doe",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-10-25T09:15:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Payment Gateway Error",
+    "description": "Payment is failing for Visa cards during checkout.",
+    "customer": "Jane Smith",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdAt": "2025-10-24T14:20:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Page Loading Slowly",
+    "description": "Dashboard page takes too long to load for some users.",
+    "customer": "Michael Brown",
+    "priority": "Medium",
+    "status": "Resolved",
+    "createdAt": "2025-10-22T10:30:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Password Reset Not Working",
+    "description": "Password reset emails are not being sent to users.",
+    "customer": "Emily Johnson",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-10-23T08:45:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Broken Link on Homepage",
+    "description": "The 'Contact Us' link on the homepage leads to a 404 error.",
+    "customer": "Chris Evans",
+    "priority": "Low",
+    "status": "Closed",
+    "createdAt": "2025-10-21T12:00:00Z"
+  },
+  {
+    "id": 6,
+    "title": "Email Notification Delay",
+    "description": "Emails are being delivered 10–15 minutes late.",
+    "customer": "Sophia Davis",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2025-10-26T11:10:00Z"
+  },
+  {
+    "id": 7,
+    "title": "Mobile App Crash",
+    "description": "The app crashes on Android 14 when accessing profile settings.",
+    "customer": "David Wilson",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "2025-10-27T13:40:00Z"
+  },
+  {
+    "id": 8,
+    "title": "Incorrect Invoice Amount",
+    "description": "Customer reported incorrect total on recent invoice.",
+    "customer": "Olivia Martinez",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-10-25T15:25:00Z"
+  },
+  {
+    "id": 9,
+    "title": "Two-Factor Authentication Fails",
+    "description": "2FA codes are not being accepted during login.",
+    "customer": "Ethan Clark",
+    "priority": "Critical",
+    "status": "Resolved",
+    "createdAt": "2025-10-20T09:00:00Z"
+  },
+  {
+    "id": 10,
+    "title": "Profile Picture Upload Error",
+    "description": "Users are unable to upload profile pictures larger than 1MB.",
+    "customer": "Ava Lewis",
+    "priority": "Low",
+    "status": "Closed",
+    "createdAt": "2025-10-18T07:55:00Z"
+  },
+  {
+    "id": 11,
+    "title": "Subscription Not Renewing",
+    "description": "Auto-renewal feature failed for some premium users.",
+    "customer": "Noah Anderson",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-10-23T10:10:00Z"
+  },
+  {
+    "id": 12,
+    "title": "Search Function Not Returning",
+    "description": "Search bar returns no results for valid queries.",
+    "customer": "Isabella Taylor",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-10-26T16:05:00Z"
+  },
+  {
+    "id": 13,
+    "title": "Dark Mode Toggle Missing",
+    "description": "Dark mode switch not visible in settings after latest update.",
+    "customer": "James Hall",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-10-19T11:30:00Z"
+  },
+  {
+    "id": 14,
+    "title": "API Timeout",
+    "description": "API calls to /user endpoint are timing out randomly.",
+    "customer": "Mia Allen",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdAt": "2025-10-28T09:55:00Z"
+  },
+  {
+    "id": 15,
+    "title": "File Download Fails",
+    "description": "PDF downloads are failing with a network error.",
+    "customer": "Liam Thomas",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-10-29T10:00:00Z"
+  }
+]
